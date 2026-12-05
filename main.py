@@ -19,7 +19,8 @@ import sys
 LINE = (
     "Stand on Bromo at dawn as the fog lifts off a sea of sand, then eat "
     "rendang still steaming in a roadside warung \u2014 Indonesia is not a "
-    "postcard, it is breakfast at 2,300 metres. Book the flight."
+    "postcard, it is breakfast at 2,300 metres. The fog lifts at dawn "
+    "whether you are there or not \u2014 book the flight."
 )
 
 
@@ -34,7 +35,7 @@ def run_checks():
         ("concrete place: Bromo", "Bromo" in text),
         ("concrete food: rendang", "rendang" in text),
         ("sensory image: fog / sea of sand", "sea of sand" in text),
-        ("booking nudge", "Book the flight" in text),
+        ("booking nudge", "book the flight" in text.lower()),
         ("valid UTF-8", True),
     ]
     try:
