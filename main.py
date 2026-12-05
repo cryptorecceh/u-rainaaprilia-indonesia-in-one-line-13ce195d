@@ -19,8 +19,8 @@ import sys
 LINE = (
     "Stand on Bromo at dawn as the fog lifts off a sea of sand, then eat "
     "rendang still steaming in a roadside warung \u2014 Indonesia is not a "
-    "postcard, it is breakfast at 2,300 metres. The fog lifts at dawn "
-    "whether you are there or not \u2014 book the flight."
+    "postcard, it is breakfast at 2,300 metres \u2014 and the only thing "
+    "missing from the picture is you. Book the flight."
 )
 
 
